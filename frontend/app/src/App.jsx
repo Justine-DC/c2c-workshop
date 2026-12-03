@@ -1,13 +1,13 @@
 import Counter from "./Counter.jsx";
 
 // ==================== EDIT ME (Lab 1) ====================
-const NAME = "Juan dela Cruz";
+const NAME = "Carl Justine Dela Cruz";
 const COURSE = "BS Computer Engineering, NU Fairview";
 const BIO =
   "I build things from circuits to cloud. Today I deployed this page to AWS with Terraform.";
 
 // Your photo: put a file in app/public/ (e.g. me.jpg) and write "/me.jpg",
-// or use your GitHub picture: "https://github.com/YOUR-USERNAME.png"
+// or use your GitHub picture: "https://github.com/Justine-DC.png"
 const PHOTO = "/photo.svg";
 // ================== END OF EDIT ME =======================
 
