@@ -5,7 +5,7 @@ your_name = "student07"
 
 # Lab 4: delete the "# " (hash AND space, so the line starts with "github_repo"),
 # then copy owner/repo from your browser's address bar. Don't type it.
-# github_repo = "your-github-username/your-repo-name"
+github_repo = "Justine-DC/c2c-workshop"
 
 # Only if you use your OWN AWS account (not the workshop login card):
 # create_github_oidc_provider = true
